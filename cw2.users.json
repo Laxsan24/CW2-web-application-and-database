@@ -1,0 +1,36 @@
+[{
+  "_id": {
+    "$oid": "675722d977719a9da109ba64"
+  },
+  "username": "Laxsan07",
+  "password": "L1"
+},
+{
+  "_id": {
+    "$oid": "67585dc413afeac9e32b907e"
+  },
+  "username": "Dave123",
+  "password": "D1"
+},
+{
+  "_id": {
+    "$oid": "6759594d65c1b68564e6a640"
+  },
+  "username": "Kevin1",
+  "password": "K1"
+},
+{
+  "_id": {
+    "$oid": "675abf82f0a011998b8ee19c"
+  },
+  "username": "John2",
+  "password": "J2"
+},
+{
+  "_id": {
+    "$oid": "675def40f0c567007d56dd19"
+  },
+  "username": "Steven3",
+  "password": "S3"
+}
+]

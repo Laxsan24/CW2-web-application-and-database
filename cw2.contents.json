@@ -1,0 +1,36 @@
+[{
+  "_id": {
+    "$oid": "675722d977719a9da109ba64"
+  },
+  "Enter title": "First Post",
+  "Enter text": "Football"
+},
+{
+  "_id": {
+    "$oid": "67585dc413afeac9e32b907e"
+  },
+  "Enter title": "Second Post",
+  "Enter text": "Netball"
+},
+{
+  "_id": {
+    "$oid": "6759594d65c1b68564e6a640"
+  },
+  "Enter title": "Third Post",
+  "Enter text": "Basketball"
+},
+{
+  "_id": {
+    "$oid": "675abf82f0a011998b8ee19c"
+  },
+  "Enter title": "Fourth Post",
+  "Enter text": "Badminton"
+},
+{
+  "_id": {
+    "$oid": "675def40f0c567007d56dd19"
+  },
+  "Enter title": "Fifth Post",
+  "Enter text": "Tennis"
+}
+]

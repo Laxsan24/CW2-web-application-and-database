@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Social media website</title>
+    <link rel="stylesheet" type="text/css" href="CSS/Style.css">
+</head>
+
+<body>
+    <h1>Social media website</h1>
+    Username: <input type = "text" id ="UsernameInput" >
+    <br>
+    Password: <input type = "text" id ="PasswordInput"> <br>
+
+    <button id = "LoginButton">Login</button>
+    <button id = "SignUpButton">Sign up</button> 
+    <button id ="LogoutButton">Logout</button> 
+    <br>
+    Search content/users: <input type = "text" id ="Search_users_or_contentInput" > 
+    <br>
+    <button id ="SearchUserButton">Search for users</button>
+    <button id ="ContentSearchButton">Search for content</button>
+    <br>
+    <button id ="FollowingButton">Follow user</button>
+    <button id ="UnfollowButton">Unfollow user</button> 
+   
+    <br>
+    
+    Enter title: <input type = "text" id ="TitleInput" > <br> 
+    Enter text: <input type = "text" id ="TextInput" > <br> 
+
+    <img id = "FbImg" src ="images/football.jpg" alt="Football" width="50" height="50"> 
+    <img id = "NbImg" src ="images/netball.jpg" alt="Netball" width="50" height="50"> 
+    <img id = "BbImg" src ="images/basketball.jpg" alt="Basketball" width="50" height="50"> 
+    <img id = "BadmintonImg" src ="images/badminton.jpg" alt="Badminton" width="50" height="50"> 
+    <img id = "TennisImg" src ="images/tennis.jpg" alt="Tennis" width="50" height="50"> 
+    <br>
+    <button id ="ContentButton1">Post Content</button>
+    <br> 
+    <small>Click the button below and it'll show a link below to the images. </small>
+    <p id="Football"></p>
+    <p id="Netball"></p>
+    <p id="BbImg"></p>
+    <p id="BadmintonImg"></p>
+    <p id="TennisImg"></p>
+    <script>
+    function UploadFunction() {
+      var x = document.getElementById("FbImg").src;
+      document.getElementById("Football").innerHTML = x;
+      var x = document.getElementById("NbImg").src;
+      document.getElementById("Netball").innerHTML = x;
+      var x = document.getElementById("BbImg").src;
+      document.getElementById("BbImg").innerHTML = x;
+      var x = document.getElementById("BadmintonImg").src;
+      document.getElementById("BadmintonImg").innerHTML = x;
+      var x = document.getElementById("TennisImg").src;
+      document.getElementById("TennisImg").innerHTML = x;
+    }
+    </script><button onclick="UploadFunction()">Click it to go to the link</button>
+
+    <form action="/C:\Users\plaxs\OneDrive\Desktop\Computer science folder\Uni work (Yr2)\Year 2\Coursework 2\public\Images" method="post" enctype="multipart/form-data">
+        <input type="file" id="Football" name="football.jpg">
+
+      </form>
+
+
+    <div id="responseBox"></div>
+    <script src="JavaScript/AJAX(frontend).js"></script>
+</body>
+
+</html>
